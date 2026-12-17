@@ -82,7 +82,9 @@ over four thousand years, the Bearer of Agonies fought back.
 
 Jesus was the ultimate example since He had ultimate power, and chose ultimate goodness! Matthew 28 
 ```
-"Do you not know that I could ask and 10 legions of angels would come and destroy the world and set me free!" He could have destroyed us all but instead He came, and gave Himself to save us.
+"Do you not know that I could ask and 10 legions of angels would come and 
+destroy the world and set me free!" He could have destroyed us all but 
+instead He came, and gave Himself to save us.
 ```
 
 {{<comments>}}
