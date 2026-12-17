@@ -34,7 +34,19 @@ When a king takes the throne it was common practice for him to kill off any othe
 
 2 Samuel 9:3–8
 ```
-[3] And the king said, “Is there not still someone of the house of Saul, that I may show the kindness of God to him?” Ziba said to the king, “There is still a son of Jonathan; he is crippled in his feet.” [4] The king said to him, “Where is he?” And Ziba said to the king, “He is in the house of Machir the son of Ammiel, at Lo-debar.” [5] Then King David sent and brought him from the house of Machir the son of Ammiel, at Lo-debar. [6] And Mephibosheth the son of Jonathan, son of Saul, came to David and fell on his face and paid homage. And David said, “Mephibosheth!” And he answered, “Behold, I am your servant.” [7] And David said to him, “Do not fear, for I will show you kindness for the sake of your father Jonathan, and I will restore to you all the land of Saul your father, and you shall eat at my table always.” [8] And he paid homage and said, “What is your servant, that you should show regard for a dead dog such as I?” (ESV)
+[3] And the king said, “Is there not still someone of the house of Saul, that
+I may show the kindness of God to him?” Ziba said to the king, “There is 
+still a son of Jonathan; he is crippled in his feet.” [4] The king said to him,
+“Where is he?” And Ziba said to the king, “He is in the house of Machir the
+son of Ammiel, at Lo-debar.” [5] Then King David sent and brought him from 
+the house of Machir the son of Ammiel, at Lo-debar. [6] And Mephibosheth the
+son of Jonathan, son of Saul, came to David and fell on his face and paid 
+homage. And David said, “Mephibosheth!” And he answered, “Behold, I am your
+servant.” [7] And David said to him, “Do not fear, for I will show you 
+kindness for the sake of your father Jonathan, and I will restore to you all
+the land of Saul your father, and you shall eat at my table always.” [8] And
+he paid homage and said, “What is your servant, that you should show regard
+for a dead dog such as I?” (ESV)
 ```
 
 David had all the power! He could have killed Mephibosheth and no one could have stopped him! But instead he used his power to do good! To be good!
@@ -68,6 +80,6 @@ over four thousand years, the Bearer of Agonies fought back.
 
 ## Jesus
 
-Jesus was the ultimate example since He had ultimate power, and chose ultimate goodness! Matthew 28: "Do you not know that I could ask and 10 legions of angels would come and destroy the world and set me free!" He could have destroyed us all but instead He came, and gave Himself to save us. 
+Jesus was the ultimate example since He had ultimate power, and chose ultimate goodness! Matthew 28 `"Do you not know that I could ask and 10 legions of angels would come and destroy the world and set me free!" He could have destroyed us all but instead He came, and gave Himself to save us.`
 
 {{<comments>}}
